@@ -16,7 +16,7 @@ API REST feita com Node.js, Express e MongoDB para gerenciar um catálogo de pro
 
 ```bash
 # clonar o repositório
-git clone https://github.com/seu-usuario/api-catalogo-produtos.git
+git clone git clone https://github.com/PedroHenriqueGoetz/api-catalogo-produtos.git
 cd api-catalogo-produtos
 
 # instalar dependências
